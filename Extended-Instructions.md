@@ -1,2 +1,2 @@
 # Extended Instructions
-[Return home](https://)
+[Return home](../home)
