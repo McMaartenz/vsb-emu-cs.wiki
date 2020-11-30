@@ -1,2 +1,2 @@
 # Extended Instructions
-[Return home](../home)
+[Return home](home)
