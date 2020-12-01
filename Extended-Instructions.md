@@ -9,5 +9,7 @@ _Should be placed on a line that will be executed, e.g. first line after_ `DEF m
 (r) equired
 (o) ptional
 
-**`FOR script times`** r-r<br>
-Execute a script a certain amount of times
+1 **`FOR script times`** r-r<br>
+2 **`FOR amount`** r<br>
+1 Execute a script a certain amount of times<br>
+2 Executes instructions between this defined FOR and a later defined ENDFOR in the code, a certain amount of times.
