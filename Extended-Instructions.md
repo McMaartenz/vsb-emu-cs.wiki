@@ -23,3 +23,6 @@ _Should be placed on a line that will be executed, e.g. first line after_ `DEF m
 2 **`DOWHILE compare_instruction value_1 value_2`** r-r-r<br>
 1 Executes a script while the internal instruction compare values return true. Checks the statement after starting code.<br>
 2 Executes instructions between this defined DOWHILE and a later defined ENDDW in the code, while the statement is true. Checks the statement after starting code.<br>
+
+**`SLEEP time`** r<br>
+Sleeps the given time in milliseconds.<br>
