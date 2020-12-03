@@ -34,3 +34,9 @@ Sleeps the given time in milliseconds.<br>
 2 **`CASEL variable`**<br>
 1 Sets the given variable to the lowercase version of input.<br>
 2 Sets the given variable to the lowercase version of itself.<br>
+
+**`PLINE start_x start_y end_x end_y`**<br>
+Draws a line from start x & y, to end x & y.<br>
+
+**`PCOL color`**<br>
+Sets the drawing color to the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
