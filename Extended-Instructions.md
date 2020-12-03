@@ -40,3 +40,6 @@ Draws a line from start x & y, to end x & y.<br>
 
 **`PCOL color`**<br>
 Sets the drawing color to the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
+
+**`PRECT x y width height`**<br>
+Draws a rectangle at the given x & y, with the corresponding width and height.
