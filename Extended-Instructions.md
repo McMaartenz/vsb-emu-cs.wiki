@@ -23,7 +23,7 @@ _Should be placed on a line that will be executed, e.g. first line after_ `DEF m
 2 Executes instructions between this defined DOWHILE and a later defined ENDDW in the code, while the statement is true. Checks the statement after starting code.<br>
 
 **`SLEEP time`**<br>
-Sleeps the given time in milliseconds.<br>
+Sleeps the given time in milliseconds. Can be interrupted by another thread.<br>
 
 1 **`CASEU variable input`**<br>
 2 **`CASEU variable`**<br>
@@ -42,4 +42,13 @@ Draws a line from start x & y, to end x & y.<br>
 Sets the drawing color to the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
 
 **`PRECT x y width height`**<br>
-Draws a rectangle at the given x & y, with the corresponding width and height.
+Draws a rectangle at the given x & y, with the corresponding width and height.<br>
+
+**`PFILL color`**<br>
+Clears the screen with the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
+
+**`BREAK`**<br>
+Break outside of a loop. Must be used inside of a loop.<br>
+
+**`CONTINUE`**<br>
+Skip the rest inside of the loop and continue on the next iteration of the loop. Must be used inside of a loop.<br>
