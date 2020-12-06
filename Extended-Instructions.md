@@ -54,6 +54,9 @@ Draws a rectangle at the given x & y, with the corresponding width and height.<b
 **`PFILL color`**<br>
 Clears the screen with the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
 
+**`PPX x y`**<br>
+Draws a pixel at x & y.<br>
+
 **`BREAK`**<br>
 Break outside of a loop. Must be used inside of a loop.<br>
 
@@ -74,4 +77,4 @@ Does nothing (No OPeration).<br>
 2 Converts the contents of the variable (binary) to INT32, and stores it inside of that.<br>
 
 **`CONMODE hide|show`**<br>
-Hides or shows the console depending on the input. Invalid input defaults into show. Exiting extended mode shows the console again.
+Hides or shows the console depending on the input. Invalid input defaults into show. Exiting extended mode shows the console again.<br>
