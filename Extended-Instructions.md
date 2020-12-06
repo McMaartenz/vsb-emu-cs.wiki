@@ -72,3 +72,6 @@ Does nothing (No OPeration).<br>
 2 **`BINTOINT variable`**<br>
 1 Converts a binary value to INT32, to then be stored inside the variable.<br>
 2 Converts the contents of the variable (binary) to INT32, and stores it inside of that.<br>
+
+**`CONMODE hide|show`**<br>
+Hides or shows the console depending on the input. Invalid input defaults into show. Exiting extended mode shows the console again.
