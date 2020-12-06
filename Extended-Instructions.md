@@ -6,6 +6,13 @@ _Should be placed on a line that will be executed, e.g. first line after_ `DEF m
 
 
 ***
+## Predefined variables
+
+**`$_pask`**<br>
+Returns user input from a messagebox.<br>
+
+***
+## Instructions
 
 1 **`FOR script times`**<br>
 2 **`FOR times`**<br>
