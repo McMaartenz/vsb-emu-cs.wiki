@@ -55,3 +55,8 @@ Skip the rest inside of the loop and continue on the next iteration of the loop.
 
 **`NOP`**<br>
 Does nothing (No OPeration).<br>
+
+1 **`TOBIN variable integer`**<br>
+2 **`TOBIN variable`**<br>
+1 Converts an integer to binary, to then be stored inside the variable.
+2 Converts the contents of the variable to binary, and stores it inside of that.
