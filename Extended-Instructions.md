@@ -65,5 +65,10 @@ Does nothing (No OPeration).<br>
 
 1 **`TOBIN variable integer`**<br>
 2 **`TOBIN variable`**<br>
-1 Converts an integer to binary, to then be stored inside the variable.<br>
-2 Converts the contents of the variable to binary, and stores it inside of that.<br>
+1 Converts an INT32 to binary, to then be stored inside the variable.<br>
+2 Converts the contents of the variable (INT32) to binary, and stores it inside of that.<br>
+
+1 **`BINTOINT variable integer`**<br>
+2 **`BINTOINT variable`**<br>
+1 Converts a binary value to INT32, to then be stored inside the variable.<br>
+2 Converts the contents of the variable (binary) to INT32, and stores it inside of that.<br>
