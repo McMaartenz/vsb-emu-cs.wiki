@@ -31,6 +31,7 @@ Break outside of a loop. Must be used inside of a loop.<br>
 
 **`CONTINUE`**<br>
 Skip the rest inside of the loop and continue on the next iteration of the loop. Must be used inside of a loop.<br>
+
 ***
 ### System
 **`SLEEP time`**<br>
@@ -38,6 +39,10 @@ Sleeps the given time in milliseconds. Can be interrupted by another thread.<br>
 
 **`CONMODE hide|show`**<br>
 Hides or shows the console depending on the input. Invalid input defaults into show. Exiting extended mode shows the console again.<br>
+**`NOP`**<br>
+Does nothing (No OPeration).<br>
+
+
 ***
 ### String functions
 1 **`CASEU variable input`**<br>
@@ -49,26 +54,11 @@ Hides or shows the console depending on the input. Invalid input defaults into s
 2 **`CASEL variable`**<br>
 1 Sets the given variable to the lowercase version of input.<br>
 2 Sets the given variable to the lowercase version of itself.<br>
+
 ***
 ### Graphics functions
-**[Requires enabling.](Engine-Options)**<br>
-**`PLINE start_x start_y end_x end_y`**<br>
-Draws a line from start x & y, to end x & y.<br>
+[Moved](Graphics-Instructions)
 
-**`PCOL color`**<br>
-Sets the drawing color to the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
-
-**`PRECT x y width height`**<br>
-Draws a rectangle at the given x & y, with the corresponding width and height.<br>
-
-**`PFILL color`**<br>
-Clears the screen with the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
-
-**`PPX x y`**<br>
-Draws a pixel at x & y.<br>
-
-**`NOP`**<br>
-Does nothing (No OPeration).<br>
 ***
 ### Conversions
 1 **`TOBIN variable integer`**<br>
