@@ -1,0 +1,18 @@
+[Return home](home)<br>
+***
+**[Requires enabling of the graphics option.](Engine-Options)**
+
+**`PLINE start_x start_y end_x end_y`**<br>
+Draws a line from start x & y, to end x & y.<br>
+
+**`PCOL color`**<br>
+Sets the drawing color to the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
+
+**`PRECT x y width height`**<br>
+Draws a rectangle at the given x & y, with the corresponding width and height.<br>
+
+**`PFILL color`**<br>
+Clears the screen with the given color. Must be in hexadecimal format, without prefix (e.g. '#' or '0x').<br>
+
+**`PPX x y`**<br>
+Draws a pixel at x & y.<br>
