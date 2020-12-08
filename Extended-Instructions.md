@@ -7,6 +7,9 @@
 **`$_pask`**<br>
 Returns user input from a messagebox.<br>
 
+**`$_maartanic`**<br>
+Returns whether or not the code is ran in the Maartanic engine.<br>
+
 ***
 ## Instructions
 
