@@ -1,0 +1,15 @@
+# Extended Instructions
+[Return home](home)
+***
+## Syntax
+`[option state]`<br>
+<b>option</b>: The option we are changing.<br>
+<b>state</b>: The state to update the option to.<br>
+***
+## Engine options
+`mode extended|vsb`<br>
+extended: enable [extended instructions](Extended-Instructions).<br>
+vsb: disable extended instructions and enable VSB compatibility.<br><br>
+`graphics enable|disable`<br>
+enable: enables a window with graphics support.<br>
+disable: disables the window and graphics support.<br><br>
