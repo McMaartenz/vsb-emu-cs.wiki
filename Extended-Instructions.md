@@ -1,11 +1,7 @@
-# Extended Instructions
 [Return home](home)
-
-**To use extended mode, the code must first contain a** `[mode extended]` **notice.**<br>
-More explanation: [At this page](Engine-Options)
-
-
 ***
+**[Requires enabling of the extended mode option.](Engine-Options)**<br>
+
 ## Predefined variables
 
 **`$_pask`**<br>
