@@ -1,4 +1,4 @@
-# Extended Instructions
+# Engine Options
 [Return home](home)
 ***
 ## Syntax
