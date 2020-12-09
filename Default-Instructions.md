@@ -249,3 +249,26 @@ Convert degrees to radians, and store the result.
 `TODEG *output input`<br>
 `TODEG *inputAndOutput`<br>
 Convert radians to degrees, and store the result.
+
+***
+### Graphics
+
+Requires graphics to be enabled at start.
+
+`SCREENPX x y color`<br>
+Set a pixel at (x,y) on screen to a hexadecimal color.
+
+`SCREENFILL color`<br>
+Fill the screen with a hexadecimal color.
+
+`SCREENLN x y a b color`<br>
+Render a line from (x,y) to (a,b) with a hexadecimal color.
+
+`SCREENOUT x y color text`<br>
+Render text at (x,y) on screen with a hexadecimal color.
+
+`SCREENREC x y a b color`<br>
+Render a non-filled rectangle from (x,y) to (a,b) with a hexadecimal color.
+
+`SCREENUPD`<br>
+Not functional in Maartanic
