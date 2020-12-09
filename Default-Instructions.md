@@ -5,7 +5,7 @@ This page contains just the default instructions.<br>
 [The extended instructions](Extended-Instructions) offer more features you may use.
 ***
 ## Variable syntax
-**`$A`**&nbsp;&nbsp;&nbsp;&nbsp;where A is the name of the variable, case sensitive.<br>
+`$A`&nbsp;&nbsp;&nbsp;&nbsp;where A is the name of the variable, case sensitive.<br>
 * A variable requires a dollar sign '$' in front. The engine automatically replaces this with the contents of this variable when ever seen.<br>
 * Some instructions *put out* data and need a place for it to be stored. In such case, the dollar sign '$' is omitted.<br>
 By not providing the dollar sign '$' it will be considered a pointer to a variable.<br>
@@ -272,3 +272,72 @@ Render a non-filled rectangle from (x,y) to (a,b) with a hexadecimal color.
 
 `SCREENUPD`<br>
 Not functional in Maartanic
+
+***
+## Predefined variables
+
+`$_ww`<br>
+Return window width.
+
+`$_wh`<br>
+Return window height.
+
+`$_cmpr`<br>
+Return previous `CMPR` instruction output, default is false.
+
+`$_projtime`<br>
+Return time elapsed since program start.
+
+`$_projid`<br>
+Return 0, project ID is not supported since we are not working inside a Scratch environment.
+
+`$_user`<br>
+Return `*guest` since username is not supported since we are not working inside a Scratch environment.
+
+`$_ver`<br>
+Return latest supported VSB version.
+
+`$_mx`<br>
+Return X position of the mouse.
+
+`$_my`<br>
+Return Y position of the mouse.
+
+`$_md`<br>
+Currently not working inside Maartanic.
+
+`$_ask`<br>
+Ask for user input in the console window and return.
+
+`$_ret`<br>
+Return the returned code/value of the child process.
+
+`$_key`<br>
+Return the value the `KEY` instruction returned.
+
+`$_redraw`<br>
+Return if a program should redraw its contents, true by default until `REDRAWOK` is called.
+
+`$_graphics`<br>
+Return if graphics mode is enabled.
+
+`$_thour`<br>
+Return current hour.
+
+`$_tminute`<br>
+Return current minute.
+
+`$_tsecond`<br>
+Return current second.
+
+`$_tyear`<br>
+Return current year.
+
+`$_tmonth`<br>
+Return current month. (Int32 value)
+
+`$_tdate`<br>
+Return day of month. (date, Int32 value)
+
+`$_tdow`<br>
+Return day of week. (Int32 value)
