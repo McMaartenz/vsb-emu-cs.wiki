@@ -1,5 +1,9 @@
 [Return home](home)
 ***
+## Notice
+This page contains just the default instructions.<br>
+[The extended instructions](Extended-Instructions) offer more features you may use.
+***
 ## Variable syntax
 **`$A`**&nbsp;&nbsp;&nbsp;&nbsp;where A is the name of the variable, case sensitive.<br>
 * A variable requires a dollar sign '$' in front. The engine automatically replaces this with the contents of this variable when ever seen.<br>
