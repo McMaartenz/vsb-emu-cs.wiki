@@ -253,7 +253,7 @@ Convert radians to degrees, and store the result.
 ***
 ### Graphics
 
-Requires graphics to be enabled at start.
+Requires graphics to be enabled at start, or [manually](Engine-Options).
 
 `SCREENPX x y color`<br>
 Set a pixel at (x,y) on screen to a hexadecimal color.
