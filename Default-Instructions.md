@@ -235,7 +235,7 @@ After the body of IF is executed, it stumbles across the `ELSE` instruction, to 
 Specifies the end of the `IF` statement.
 
 `CMPR type valueA valueB`<br>
-Compare the values using a compare type and store the result into predefined variable `$_cmpr`.
+Compare the values using a compare type and store the result into predefined variable `$_cmpr`. See title Compare types.
 
 ***
 ### Conversions
@@ -341,3 +341,58 @@ Return day of month. (date, Int32 value)
 
 `$_tdow`<br>
 Return day of week. (Int32 value)
+
+***
+
+## Compare types
+
+EQL / E<br>
+Equality check between A and B
+
+NEQL / NE<br>
+Inequality check between A and B
+
+G<br>
+If A greater than B
+
+NG<br>
+If A not greater than B
+
+GE<br>
+If A greater than or equal to B
+
+NGE<br>
+If A not greater than or equal to B
+
+L<br>
+If A less than B
+
+NL<br>
+If A not less than B
+
+LE<br>
+If A less than or equal to B
+
+NLE<br>
+If A not less than or equal to B
+***
+### Bitwise operations on 1 bit
+Works on one value, not 111 and 010 for instance.<br><br>
+
+OR<br>
+A or B
+
+AND<br>
+A and B
+
+XOR<br>
+A xor B
+
+XNOR<br>
+A xnor B
+
+NOR<br>
+A nor B
+
+NAND<br>
+A nand B
