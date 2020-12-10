@@ -2,7 +2,7 @@
 ***
 [Requires enabling of the graphics option.](Engine-Options)
 
-`PLINE start_x start_y end_x end_y`**<br>
+`PLINE start_x start_y end_x end_y`<br>
 Draws a line from start x & y, to end x & y.<br>
 
 `PCOL color`<br>
