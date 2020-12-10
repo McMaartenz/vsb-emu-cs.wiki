@@ -9,6 +9,13 @@ Returns user input from a messagebox.<br>
 
 `$_maartanic`<br>
 Returns whether or not the code is ran in the Maartanic engine.<br>
+***
+## Advanced variable syntax
+Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
+
+Briefly explained:<br>
+* `#A` *(memory accessor)*<br>Return value at memory address of A&emsp;&#8594;&emsp;*Memory address indexing starts from 0.*
+* `%B.A` *(string indexer)*<br>Return character at index B of value A.
 
 ***
 ## Instructions
