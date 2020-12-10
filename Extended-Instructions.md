@@ -67,7 +67,7 @@ Does nothing (No OPeration).<br>
 2 Sets the given variable to the lowercase version of itself.<br>
 
 ***
-### Graphics functions
+### Graphics
 [Moved](Graphics-Instructions)
 
 ***
