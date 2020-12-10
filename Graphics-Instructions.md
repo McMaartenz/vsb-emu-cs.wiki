@@ -7,7 +7,7 @@ Are your drawing operations not showing up? Have you checked the color, and if y
 Draws a line from start x & y, to end x & y.<br>
 
 `PCOL color`<br>
-Sets the drawing color to the given color. Must be in hexadecimal format with prefix (e.g. '#' or '0x').<br>
+Sets the drawing color to the given color. Must be in hexadecimal format with prefix `0x`.<br>
 
 `PRECT x y width height`<br>
 Draws a rectangle at the given x & y, with the corresponding width and height.<br>
@@ -16,7 +16,7 @@ Draws a rectangle at the given x & y, with the corresponding width and height.<b
 Draws a filled rectangle at the given x & y, with the corresponding width and height.<br>
 
 `PFILL color`<br>
-Clears the screen with the given color. Must be in hexadecimal format with prefix (e.g. '#' or '0x').<br>
+Clears the screen with the given color. Must be in hexadecimal format with prefix `0x`.<br>
 
 `PPX x y`<br>
 Draws a pixel at x & y.<br>
