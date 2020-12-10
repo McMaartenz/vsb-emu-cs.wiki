@@ -1,4 +1,5 @@
 [Return home](home)<br>
+Are your drawing operations not showing up? Have you checked the color, and if you used the PUPD instruction?
 ***
 [Requires enabling of the graphics option.](Engine-Options)
 
