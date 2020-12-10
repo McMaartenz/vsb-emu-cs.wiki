@@ -2,7 +2,7 @@
 
 ## Engine
 [Engine options](Engine-Options)<br>
-[Return codes](Return-Codes)<br>
+[Exit codes](Exit-Codes)<br>
 
 ***
 ## Instructions
