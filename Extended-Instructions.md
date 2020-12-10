@@ -5,10 +5,13 @@
 ## Predefined variables
 
 `$_pask`<br>
-Returns user input from a messagebox.<br>
+Returns user input from a messagebox. Requires graphics option enabled.<br>
 
 `$_maartanic`<br>
 Returns whether or not the code is ran in the Maartanic engine.<br>
+
+`$_istype`<br>
+Returns the output of the `ISTYPE` instruction.
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
@@ -87,3 +90,7 @@ Converts an RGB code to hexadecimal, to then be stored inside the variable.<br>
 
 `HEXTORGB *r *g *b hex`<br>
 Converts a hexadecimal code to RGB, to then be stored inside each variable, respectively.<br>
+
+`ISTYPE T value`<br>
+Tests if value is a type of T, to then be stored whether or not it is inside `$_istype`.<br>
+T must either be: int, int32, uint, uint32, bool, double, float, byte, char. 
