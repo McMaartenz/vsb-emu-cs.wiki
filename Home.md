@@ -1,5 +1,11 @@
 # Maartanic Engine documentation
 
-[Default instructions](Default-Instructions)<br>
-[Engine options](Engine-Options)<br>
-[Extended instructions](Extended-Instructions)<br>
+## Engine
+[Engine options](../Engine-Options)<br>
+[Return codes](../Return-Codes)<br>
+
+***
+## Instructions
+[Default instructions](../Default-Instructions)<br>
+[Extended instructions](../Extended-Instructions)<br>
+[Graphics instructions](../Graphics-Instructions)<br>
