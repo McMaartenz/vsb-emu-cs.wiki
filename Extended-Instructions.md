@@ -81,3 +81,9 @@ Does nothing (No OPeration).<br>
 2 `BINTOINT variable`<br>
 1 Converts a binary value to Int32, to then be stored inside the variable.<br>
 2 Converts the contents of the variable (binary) to Int32, and stores it inside of that.<br>
+
+`RGBTOHEX *result r g b`<br>
+Converts an RGB code to hexadecimal, to then be stored inside the variable.<br>
+
+`HEXTORGB *r *g *b hex`<br>
+Converts a hexadecimal code to RGB, to then be stored inside each variable, respectively.<br>
