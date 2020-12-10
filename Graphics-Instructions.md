@@ -11,6 +11,9 @@ Sets the drawing color to the given color. Must be in hexadecimal format with pr
 `PRECT x y width height`<br>
 Draws a rectangle at the given x & y, with the corresponding width and height.<br>
 
+`PFRECT x y width height`<br>
+Draws a filled rectangle at the given x & y, with the corresponding width and height.<br>
+
 `PFILL color`<br>
 Clears the screen with the given color. Must be in hexadecimal format with prefix (e.g. '#' or '0x').<br>
 
