@@ -111,8 +111,8 @@ Create a new variable, default data is `0`
 `SET *variableName newData`<br>
 Set an existing variable to new data.
 
-`DEL *variableName`<br>
-Removes an existing variable.
+`DEL *variableName (...)`<br>
+Removes listed variables.
 
 `PUSH value`<br>
 Push to the stack.
