@@ -235,7 +235,8 @@ After the body of IF is executed, it stumbles across the `ELSE` instruction, to 
 Specifies the end of the `IF` statement.
 
 `CMPR type valueA valueB`<br>
-Compare the values using a compare type and store the result into predefined variable `$_cmpr`. See title Compare types.
+`CMP type valueA valueB`<br>
+Compare the values using a compare type and store the result into predefined variable `$_cmpr`/`$_cmp`. See title Compare types.
 
 ***
 ### Conversions
@@ -283,7 +284,8 @@ Return window width.
 Return window height.
 
 `$_cmpr`<br>
-Return previous `CMPR` instruction output, default is false.
+`$_cmp`<br>
+Return previous `CMPR`/`CMP` instruction output, default is false.
 
 `$_projtime`<br>
 Return time elapsed since program start.
