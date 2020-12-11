@@ -12,6 +12,10 @@ Returns whether or not the code is ran in the Maartanic engine.<br>
 
 `$_istype`<br>
 Returns the output of the `ISTYPE` instruction.
+
+`$_pconf`<br>
+Returns user confirmation from a messagebox. Requires graphics option enabled.<br>
+
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
