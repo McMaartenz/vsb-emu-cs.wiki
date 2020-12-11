@@ -272,7 +272,7 @@ Render text at (x,y) on screen with a hexadecimal color.
 Render a non-filled rectangle from (x,y) to (a,b) with a hexadecimal color.
 
 `SCREENUPD`<br>
-Not functional in Maartanic
+Update the screen with pending GPU operations.
 
 ***
 ## Predefined variables
