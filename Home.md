@@ -10,3 +10,5 @@
 [Extended instructions](Extended-Instructions)<br>
 [Graphics instructions](Graphics-Instructions)<br>
 ***
+## Other
+[Possible keys](Possible-Keys)<br>
