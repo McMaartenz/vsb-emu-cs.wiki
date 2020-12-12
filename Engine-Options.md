@@ -21,7 +21,7 @@ Wrong usage:
 [mode extended]
 DEF main
     PRINT "Hello World from extended mode!"
-
+```
 ***
 ## Engine options
 `mode extended|vsb`<br>
