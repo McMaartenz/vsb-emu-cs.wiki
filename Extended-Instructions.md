@@ -71,6 +71,9 @@ Hides or shows the console depending on the input. Invalid input defaults into s
 `REALMODE condition`<br>
 Enables or disables the real mode. Enabling requires explicit confirmation from user. [Real mode](Real-Mode) is dangerous.
 
+`CLP text` Requires [real mode](Real-Mode).<br>
+Sets clipboard to the text.<br>
+
 `NOP`<br>
 Does nothing (No OPeration).<br>
 
