@@ -151,3 +151,6 @@ Is Not INSide Inclusive. Checks if the coordinates x and y are **not** inside th
 
 `RECTCH *result x y w h x2 y2 w2 h2`<br>
 Check whether or not the two specified rectangles are touching each other, to then be stored inside the result.<br>
+
+`DIST *result x y x2 y2`<br>
+Calculate the distance between point (x, y) and (x2, y2) with float, to then be stored inside the result.<br>
