@@ -19,6 +19,9 @@ Returns user confirmation from a messagebox. Requires graphics option enabled.<b
 `$_focus`<br>
 Returns whether or not the console or display window is focused.<br>
 
+`$_time`<br>
+Return time elapsed since program start. Shorter version of `$_projtime`.
+
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
