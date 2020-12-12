@@ -36,7 +36,7 @@ Return screen height.
 
 ***
 ## Advanced variable syntax
-Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
+Adding onto the `$` syntax, we have a *memory* address and an *indexer*.<br>
 
 Briefly explained:<br>
 * `#A` *(memory accessor)*<br>Return value at memory address of A&emsp;&#8594;&emsp;*Memory address indexing starts from 0.*
