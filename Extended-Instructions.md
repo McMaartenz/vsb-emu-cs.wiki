@@ -148,3 +148,6 @@ Is Not INSide. Checks if the coordinates x and y are **not** inside the specifie
 
 `ININSI *result x y rec_x rec_y rec_w rec_h`<br>
 Is Not INSide Inclusive. Checks if the coordinates x and y are **not** inside the specified rectangle, to then be stored in the result. Borders of rectangle included, unlike `ININS` instruction.<br>
+
+`RECTCH *result x y w h x2 y2 w2 h2`<br>
+Check whether or not the two specified rectangles are touching each other, to then be stored inside the result.<br>
