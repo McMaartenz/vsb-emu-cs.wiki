@@ -141,4 +141,4 @@ T must either be: int, int32, uint, uint32, bool, double, float, byte, char.<br>
 Is INSide. Checks if the coordinates x and y are inside the specified rectangle, to then be stored in the result.
 
 `IINSI *result x y rec_x rec_y rec_w rec_h`<br>
-Is INSide Included. Checks if the coordinates x and y are inside the specified rectangle, to then be stored in the result. Borders of rectangle included, unlike `IINS` instruction.
+Is INSide Inclusive. Checks if the coordinates x and y are inside the specified rectangle, to then be stored in the result. Borders of rectangle included, unlike `IINS` instruction.
