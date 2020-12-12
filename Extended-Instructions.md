@@ -16,6 +16,9 @@ Returns the output of the `ISTYPE` instruction.
 `$_pconf`<br>
 Returns user confirmation from a messagebox. Requires graphics option enabled.<br>
 
+`$_focus`<br>
+Returns whether or not the console or display window is focused.<br>
+
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
