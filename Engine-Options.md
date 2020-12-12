@@ -10,9 +10,17 @@ For instance, right after entry point `DEF main`.
 
 ```
 DEF main
+    ; This will run
     [mode extended]
     PRINT "Hello World from extended mode!"
 ```
+
+Wrong usage:
+```
+; Entry point is the main method, therefore this does not get executed.
+[mode extended]
+DEF main
+    PRINT "Hello World from extended mode!"
 
 ***
 ## Engine options
