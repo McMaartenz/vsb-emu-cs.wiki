@@ -221,6 +221,9 @@ Calculate the floor of the value, and store the result.
 `CEIL *result value`<br>
 Calculate the ceiling of the value, and store the result.
 
+`SQRT *result value`<br>
+Calculate the square root of the value, and store the result.
+
 ***
 ### Loop control and conditions
 
