@@ -79,7 +79,7 @@ Does nothing (No OPeration).<br>
 
 
 ***
-### String functions
+### String
 1 `CASEU variable input`<br>
 2 `CASEU variable`<br>
 1 Sets the given variable to the uppercase version of input.<br>
@@ -114,4 +114,13 @@ Converts a hexadecimal code to RGB, to then be stored inside each variable, resp
 
 `ISTYPE T value`<br>
 Tests if value is a type of T, to then be stored whether or not it is inside `$_istype`.<br>
-T must either be: int, int32, uint, uint32, bool, double, float, byte, char. 
+T must either be: int, int32, uint, uint32, bool, double, float, byte, char.<br>
+
+***
+### Coordinates
+
+`IINS *result x y rec_x rec_y rec_w rec_h`<br>
+Checks if the coordinates x and y are inside the specified rectangle, to then be stored in the result.
+
+`IINSI *result x y rec_x rec_y rec_w rec_h`<br>
+Checks if the coordinates x and y are inside the specified rectangle, to then be stored in the result. Borders of rectangle included, unlike `IINS` instruction.
