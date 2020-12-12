@@ -26,3 +26,9 @@ Pushes pending drawing operations to the screen.<br>
 
 `RES w h`<br>
 Updates the screen resolution to the specified size.<br>
+
+`PELP x y w h`<br>
+Draws an ellipse specified by a bounding rectangle.<br>
+
+`PFELP x y w h`<br>
+Draws a filled ellipse specified by a bounding rectangle.<br>
