@@ -38,3 +38,6 @@ Draws a curve going through each point specified. Add as many points (x & y argu
 
 `PCCRV x y (...)`<br>
 Draws a closed curve going through each point specified, connecting the last point with the first. Add as many points (x & y arguments) as you would like.<br>
+
+`PFCRV x y (...)`<br>
+Draws a filled closed curve going through each point specified, filling the contents as well. Connecting the last point with the first. Add as many points (x & y arguments) as you would like.<br>
