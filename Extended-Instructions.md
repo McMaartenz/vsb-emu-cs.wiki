@@ -34,14 +34,22 @@ Briefly explained:<br>
 2 Executes instructions between this defined FOR and a later defined ENDF in the code, a certain amount of times.<br>
 
 1 `WHILE script compare_instruction value_1 value_2`<br>
-2 `WHILE compare_instruction value_1 value_2`<br>
+2 `WHILE script case`<br>
+3 `WHILE compare_instruction value_1 value_2`<br>
+4 `WHILE case`<br>
 1 Executes a script while the internal instruction compare values return true. Checks the statement before starting code.<br>
-2 Executes instructions between this defined WHILE and a later defined ENDW in the code, while the statement is true. Checks the statement before starting code.<br>
+2 Executes a script as long as case is true.<br>
+3 Executes instructions between this defined `WHILE` and a later defined ENDW in the code, while the statement is true. Checks the statement before starting code.<br>
+4 Executes instructions between this defind `WHILE` and a later defined `ENDW` in the code, while the case is true.<br>
 
 1 `DOWHILE script compare_instruction value_1 value_2`<br>
-2 `DOWHILE compare_instruction value_1 value_2`<br>
+2 `DOWHILE script case`<br>
+3 `DOWHILE compare_instruction value_1 value_2`<br>
+4 `DOWHILE case`<br>
 1 Executes a script while the internal instruction compare values return true. Checks the statement after starting code.<br>
-2 Executes instructions between this defined DOWHILE and a later defined ENDDW in the code, while the statement is true. Checks the statement after starting code.<br>
+2 Executes a script as long as case is true.
+3 Executes instructions between this defined `DOWHILE` and a later defined ENDDW in the code, while the statement is true. Checks the statement after starting code.<br>
+4 Executes instructions between this defined `DOWHILE` and a later defined ENDDW in the code, while the statement is true.<br>
 
 `BREAK`<br>
 Break outside of a loop. Must be used inside of a loop.<br>
