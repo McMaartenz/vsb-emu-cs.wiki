@@ -22,6 +22,12 @@ Returns whether or not the console or display window is focused.<br>
 `$_time`<br>
 Return time elapsed since program start. Shorter version of `$_projtime`.
 
+`$_pw`<br>
+Return console window width, or display window width when graphics are enabled.
+
+`$_ph`<br>
+Return console window height, or display window height when graphics are enabled.
+
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
