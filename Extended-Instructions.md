@@ -28,6 +28,12 @@ Return console window width, or display window width when graphics are enabled.
 `$_ph`<br>
 Return console window height, or display window height when graphics are enabled.
 
+`$_scrw`<br>
+Return screen width.
+
+`$_scrh`<br>
+Return screen height.
+
 ***
 ## Advanced variable syntax
 Adding on to the `$` syntax, we have a *memory* address and an *indexer*.<br>
