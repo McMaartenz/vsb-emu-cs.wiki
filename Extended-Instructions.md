@@ -54,8 +54,11 @@ Skip the rest inside of the loop and continue on the next iteration of the loop.
 `SLEEP time`<br>
 Sleeps the given time in milliseconds. Can be interrupted by another thread.<br>
 
-`CONMODE hide|show`<br>
+`CONMODE hide|show` Requires [real mode](Real-Mode).<br>
 Hides or shows the console depending on the input. Invalid input defaults into show. Exiting extended mode shows the console again.<br>
+
+`REALMODE condition`
+Enables or disables the real mode. Enabling requires explicit confirmation from user. [Real mode](Real-Mode) is dangerous.
 
 `NOP`<br>
 Does nothing (No OPeration).<br>
