@@ -23,3 +23,6 @@ Draws a pixel at x & y.<br>
 
 `PUPD`<br>
 Pushes pending drawing operations to the screen.<br>
+
+`RES w h`<br>
+Updates the screen resolution to the specified size.<br>
