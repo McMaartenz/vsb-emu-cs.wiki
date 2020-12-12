@@ -57,6 +57,9 @@ Break outside of a loop. Must be used inside of a loop.<br>
 `CONTINUE`<br>
 Skip the rest inside of the loop and continue on the next iteration of the loop. Must be used inside of a loop.<br>
 
+`USING variable (data)`<br>
+Make a scope where a variable is available in. When `ENDU` is reached, it reaches the end of the `USING` statement. It automatically disposes the variable for you.
+
 ***
 ### System
 `SLEEP time`<br>
