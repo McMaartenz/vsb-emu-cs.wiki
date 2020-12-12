@@ -105,8 +105,10 @@ Print text to the screen, without a newline included.
 Clear the console buffer.
 
 ### Variables and data
-`NEW *variableName (data)`<br>
-Create a new variable, default data is `0`
+`NEW *variableName (data) (| ...)`<br>
+Create a new variable, default data is `0`<br>
+Multiple variable declarations in one line are separated by a pipeline `|` where `*variableName (data)` is the declaration.
+Example: `NEW a te | b | c | d qw`. Parsed data: a = "te", b = 0, c = 0, d = "qw". To escape pipeline, use quotes.
 
 `SET *variableName newData`<br>
 Set an existing variable to new data.
