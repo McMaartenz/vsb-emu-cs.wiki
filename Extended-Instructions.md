@@ -154,3 +154,6 @@ Check whether or not the two specified rectangles are touching each other, to th
 
 `DIST *result x y x2 y2`<br>
 Calculate the distance between point (x, y) and (x2, y2) with float, to then be stored inside the result.<br>
+
+`MIDPNT *resx *resy x y x2 y2`<br>
+Calculate the midpoint between point (x, y) and (x2, y2) with float, to then be stored inside the result x & y.<br>
