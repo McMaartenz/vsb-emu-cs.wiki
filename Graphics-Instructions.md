@@ -32,3 +32,9 @@ Draws an ellipse specified by a bounding rectangle.<br>
 
 `PFELP x y w h`<br>
 Draws a filled ellipse specified by a bounding rectangle.<br>
+
+`PCRV x y (...)`<br>
+Draws a curve going through each point specified. Add as many points (x & y arguments) as you would like.<br>
+
+`PCCRV x y (...)`<br>
+Draws a closed curve going through each point specified, connecting the last point with the first. Add as many points (x & y arguments) as you would like.<br>
