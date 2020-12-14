@@ -105,6 +105,9 @@ After the TRY statement succeeded or not, it jumps to the corresponding `ENDT` i
 `ERR code message`<br>
 Raise an exception, code must be an [event code](Event-Code).
 
+`EXTCALL file entryPoint (...)`<br>
+Call an external function from the specified file. Allows for optional arguments to be given at the end.
+
 ***
 ### String
 1 `CASEU variable input`<br>
