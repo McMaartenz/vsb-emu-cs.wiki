@@ -90,9 +90,10 @@ Return to parent process. [A list of codes](Exit-Codes).
 `KEY key`<br>
 Detect if the key is pressed, and store the result in predefined variable `$_key`.
 
-`DO method`<br>
-`CALL method`<br>
+`DO method (...)`<br>
+`CALL method (...)`<br>
 Jump to the method and execute its contents, then return to this code. See `RET`.
+[Extended mode](Extended-Instructions) offer the ability to send arguments to a method, accessible through the `@` variable prefix.
 
 ### Screen I/O
 `PRINT text ...`<br>
