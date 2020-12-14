@@ -78,6 +78,7 @@ Find the index of the first occurrence of string inside input, and store it.
 `DEF methodName`<br>
 Start the definition of a method. See `ENDDEF`.
 
+`EDEF methodName`<br>
 `ENDDEF methodName`<br>
 Indicates the end of the definition of a method.
 
