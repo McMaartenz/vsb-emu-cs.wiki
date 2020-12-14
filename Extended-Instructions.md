@@ -36,11 +36,12 @@ Return screen height.
 
 ***
 ## Advanced variable syntax
-Adding onto the `$` syntax, we have a *memory* address and an *indexer*.<br>
+Adding onto the `$` syntax, we have a *memory* address, an *indexer*, and a *parameter*.<br>
 
 Briefly explained:<br>
 * `#A` *(memory accessor)*<br>Return value at memory address of A&emsp;&#8594;&emsp;*Memory address indexing starts from 0.*
 * `%B.A` *(string indexer)*<br>Return character at index B of value A.
+* `@A` *(parameter accessor)*<br>Return parameter nr. A given from parent method. See `DO`/`CALL`
 
 ***
 ## Instructions
