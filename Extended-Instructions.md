@@ -96,6 +96,14 @@ Sets clipboard to the text.<br>
 `NOP`<br>
 Does nothing (No OPeration).<br>
 
+`TRY`<br>
+Specifies a body that should be protected from runtime errors. On an exception, it jumps to the corresponding `CATCH` instruction of the try...catch statement.<br>
+After the TRY statement succeeded or not, it jumps to the corresponding `ENDT` instruction of the try...catch statement.
+<br>A `TRY` body has the structure of `TRY` ... `CATCH` ... `ENDT`.<br>
+[Event codes that will appear.](Event-Codes)
+
+`ERR code message`<br>
+Raise an exception, code must be an [event code](Event-Code).
 
 ***
 ### String
