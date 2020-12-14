@@ -45,5 +45,8 @@ Draws a filled closed curve going through each point specified, filling the cont
 `PPY x y x2 y2 x3 y3 x4 y4 (...)`<br>
 Draws a polygon at the specified coordinates. Add as many points (x & y arguments) as you would like. Amount of points should be a multiple of 3 + 1.<br>
 
-` PFPY x y x2 y2 x3 y3 x4 y4 (...)`<br>
+`PFPY x y x2 y2 x3 y3 x4 y4 (...)`<br>
 Draws a filled polygon at the specified coordinates. Add as many points (x & y arguments) as you would like. Amount of points should be a multiple of 3 + 1.<br>
+
+`PIMG file x y`<br>
+Draws the image of the specified file at the specified coordinates. 
