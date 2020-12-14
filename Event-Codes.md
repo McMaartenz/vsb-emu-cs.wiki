@@ -9,7 +9,7 @@ Programs may raise events since v1.2 with codes.<br>
 `5`&nbsp;&nbsp;&nbsp;Could not find a spot to jump to in order to resume execution as expected<br>
 `6`&nbsp;&nbsp;&nbsp;NULL reference (The object referenced does not exist)<br>
 `7`&nbsp;&nbsp;&nbsp;Index out of bounds<br>
-`8`&nbsp;&nbsp;&nbsp;Program was not executable<br>
+`8`&nbsp;&nbsp;&nbsp;File does not exist<br>
 `9`&nbsp;&nbsp;&nbsp;Underflow<br>
 `10`&nbsp;&nbsp;Unrecognized<br>
 `11`&nbsp;&nbsp;Malformed<br>
