@@ -44,7 +44,7 @@ This indicates there are more possible options. As alternative, parantheses arou
 ***
 ## Instructions
 
-### String functions
+### String
 
 `SIZE *length value`<br>
 `SIZE *valueAndLength`<br>
@@ -93,7 +93,7 @@ Detect if the key is pressed, and store the result in predefined variable `$_key
 `DO method (...)`<br>
 `CALL method (...)`<br>
 Jump to the method and execute its contents, then return to this code. See `RET`.
-[Extended mode](Extended-Instructions) offer the ability to send arguments to a method, accessible through the `@` variable prefix.
+[Extended mode](Extended-Instructions) offers the ability to send arguments to a method, accessible through the `@` variable prefix.
 
 ### Screen I/O
 `PRINT text ...`<br>
