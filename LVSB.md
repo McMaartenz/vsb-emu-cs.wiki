@@ -330,8 +330,52 @@ Set program counter to given address, if the given data is anything but false (0
 Jumps to the third line of the code, if #1 is anything but false (0).
 
 ```asm
-JF
+JT
 ~3
+#1
+```
+</details>
+
+***
+
+`RJMP` - 1 :: address<br>
+Set program counter to address relative to current program counter.
+<details>
+<summary>Example</summary>
+Jumps to the first line of the code.
+
+```asm
+RJMP
+~1
+```
+</details>
+
+***
+
+`RJF` - 2 :: address, data<br>
+Set program counter to given address relative to current, if the given data is false (0).
+<details>
+<summary>Example</summary>
+Jumps seven lines forward, if #2 is false (0).
+
+```asm
+RJF
+~7
+#2
+```
+</details>
+
+***
+
+`RJT` - 2 :: address, data<br>
+Set program counter to given address relative to current, if the given data is anything but false (0).
+<details>
+<summary>Example</summary>
+Jumps seventeen lines backwards, if #1 is anything but false (0).
+
+```asm
+RJT
+~-17
 #1
 ```
 </details>
