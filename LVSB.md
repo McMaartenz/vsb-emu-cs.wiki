@@ -447,9 +447,39 @@ Jump to the given address relative to the current if X == Y.
 Jump fourteen lines forward if #1 is 1337.
 
 ```asm
-JE
+RJE
 ~14
 #1
 ~1337
+```
+</details>
+
+`JNE` - 3 :: address, x, y<br>
+Jump to the given address if X != Y.
+<details>
+<summary>Example</summary>
+Jump to L12 if #6 is 3.14159.
+
+```asm
+JNE
+~12
+#6
+~3.14159
+```
+</details>
+
+***
+
+`RJNE` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X != Y.
+<details>
+<summary>Example</summary>
+Jump twenty-five lines forward if #3 is 2017.
+
+```asm
+RJNE
+~25
+#3
+~2017
 ```
 </details>
