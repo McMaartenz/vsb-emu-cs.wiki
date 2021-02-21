@@ -393,3 +393,31 @@ CIN
 ~16
 ```
 </details>
+
+***
+
+`INC` - 1 :: address<br>
+Increment the given memory address.
+<details>
+<summary>Example</summary>
+Increment #15
+
+```asm
+INC
+~15
+```
+</details>
+
+***
+
+`DEC` - 1 :: address<br>
+Decrement the given memory address.
+<details>
+<summary>Example</summary>
+Decrement #63
+
+```asm
+DEC
+~63
+```
+</details>
