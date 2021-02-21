@@ -112,3 +112,39 @@ MOV
 #5
 ```
 </details>
+
+***
+
+`SUB` - 3 :: destination; x; y<br>
+DEST ← (X - Y)
+<details>
+<summary>Example</summary>
+Subtract 5 from 4, put result in #2 and print to the screen.
+
+```asm
+SUB
+~2
+~4
+~5
+COUT
+#2
+```
+</details>
+
+***
+
+`ADD` - 3 :: destination; x; y<br>
+DEST ← (X + Y)
+<details>
+<summary>Example</summary>
+Add 8 to 16, put result in #127 and print to the screen.
+
+```asm
+ADD
+~127
+~16
+~8
+COUT
+#127
+```
+</details>
