@@ -216,3 +216,33 @@ FMUL
 ~3.14159
 ```
 </details>
+
+***
+
+`SQRT` - 3 :: destination; x<br>
+DEST ← floor( sqrt(X) ) ***Integer***
+<details>
+<summary>Example</summary>
+Put square root of 25 in #4
+
+```asm
+SQRT
+~4
+~25
+```
+</details>
+
+***
+
+`FSQRT` - 3 :: destination; x<br>
+DEST ← sqrt(X) ***Floating point***
+<details>
+<summary>Example</summary>
+Put square root of 23 inside #3
+
+```asm
+FSQRT
+~3
+~23
+```
+</details>
