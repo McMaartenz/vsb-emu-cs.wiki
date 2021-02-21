@@ -39,7 +39,6 @@ OPCODE
 ~1
 #14
 ```
-
 </details>
 
 ***
@@ -54,7 +53,6 @@ Allocates 5 memory spaces, initialized with `0`.
 ALOC
 ~5
 ```
-
 </details>
 
 ***
@@ -69,7 +67,6 @@ Frees the last 127 memory spaces
 FREE
 ~127
 ```
-
 </details>
 
 ***
@@ -85,5 +82,18 @@ HLT
 FREE
 ~5
 ```
+</details>
 
+***
+
+`COUT` - 1<br>
+Console OUT, print to the system console.
+<details>
+<summary>Example</summary>
+Print Hello world! to the screen.
+
+```asm
+COUT
+~Hello world!
+```
 </details>
