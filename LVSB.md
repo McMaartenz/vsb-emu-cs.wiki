@@ -305,3 +305,33 @@ JMP
 ~1
 ```
 </details>
+
+***
+
+`JF` - 2 :: address, data<br>
+Set program counter to given address, if the given data is false (0).
+<details>
+<summary>Example</summary>
+Jumps to the first line of the code, if #2 is false (0).
+
+```asm
+JF
+~1
+#2
+```
+</details>
+
+***
+
+`JT` - 2 :: address, data<br>
+Set program counter to given address, if the given data is anything but false (0).
+<details>
+<summary>Example</summary>
+Jumps to the third line of the code, if #1 is anything but false (0).
+
+```asm
+JF
+~3
+#1
+```
+</details>
