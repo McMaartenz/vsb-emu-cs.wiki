@@ -97,3 +97,18 @@ COUT
 ~Hello world!
 ```
 </details>
+
+***
+
+`MOV` - 2 :: memory address to store to; what to store<br>
+Store to a memory address.
+<details>
+<summary>Example</summary>
+Set memory space 1 to data inside memory 5. (Copy data from #5 to #1)
+
+```asm
+MOV
+~1
+#5
+```
+</details>
