@@ -41,3 +41,33 @@ OPCODE
 ```
 
 </details>
+
+***
+
+`ALOC` - 1<br>
+Allocate X memory spaces to be used later inside operations.
+<details>
+<summary>Example</summary>
+Allocates 5 memory spaces, initialized with `0`.
+
+```asm
+ALOC
+~5
+```
+
+</details>
+
+***
+
+`FREE` - 1<br>
+Free X memory spaces.
+<details>
+<summary>Example</summary>
+Frees the last 127 memory spaces
+
+```asm
+FREE
+~127
+```
+
+</details>
