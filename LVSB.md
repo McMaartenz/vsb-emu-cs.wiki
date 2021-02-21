@@ -71,3 +71,19 @@ FREE
 ```
 
 </details>
+
+***
+
+`HLT` - 0<br>
+Halts program.
+<details>
+<summary>Example</summary>
+Halt the program. The next `FREE` instruction will not be executed, and 5 memory spaces will not be freed.
+
+```asm
+HLT
+FREE
+~5
+```
+
+</details>
