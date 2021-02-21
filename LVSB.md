@@ -379,3 +379,17 @@ RJT
 #1
 ```
 </details>
+
+***
+
+`CIN` - 2 :: address<br>
+Console IN, acquire text from the system console.
+<details>
+<summary>Example</summary>
+Store user input inside memory address 16
+
+```asm
+CIN
+~16
+```
+</details>
