@@ -421,3 +421,35 @@ DEC
 ~63
 ```
 </details>
+
+***
+
+`JE` - 3 :: address, x, y<br>
+Jump to the given address if X == Y.
+<details>
+<summary>Example</summary>
+Jump to L14 if #1 is 0.
+
+```asm
+JE
+~14
+#1
+~0
+```
+</details>
+
+***
+
+`RJE` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X == Y.
+<details>
+<summary>Example</summary>
+Jump fourteen lines forward if #1 is 1337.
+
+```asm
+JE
+~14
+#1
+~1337
+```
+</details>
