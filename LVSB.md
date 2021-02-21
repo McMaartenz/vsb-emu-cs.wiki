@@ -148,3 +148,71 @@ COUT
 #127
 ```
 </details>
+
+***
+
+`DIV` - 3 :: destination; x; y<br>
+DEST ← floor(X / Y) ***Integer division***
+<details>
+<summary>Example</summary>
+Divide 16 by 7 and store in #63, then print it.
+
+```asm
+DIV
+~63
+~16
+~7
+COUT
+#63
+```
+</details>
+
+***
+
+`FDIV` - 3 :: destination; x; y<br>
+DEST ← (X / Y) ***Floating point division***
+<details>
+<summary>Example</summary>
+Divide 4 by 53 and store in #1, then print it.
+
+```asm
+FDIV
+~1
+~4
+~53
+COUT
+#1
+```
+</details>
+
+***
+
+`MUL` - 3 :: destination; x; y<br>
+DEST ← floor(X * Y) ***Integer multiplication***
+<details>
+<summary>Example</summary>
+Multiply 42 with 3 and store in #3221.
+
+```asm
+MUL
+~3221
+~42
+~3
+```
+</details>
+
+***
+
+`FMUL` - 3 :: destination; x; y<br>
+DEST ← (X * Y) ***Floating point multiplication***
+<details>
+<summary>Example</summary>
+Multiply 10.0 with 3.14159 and store in #255.
+
+```asm
+FMUL
+~255
+~10
+~3.14159
+```
+</details>
