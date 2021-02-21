@@ -382,7 +382,7 @@ RJT
 
 ***
 
-`CIN` - 2 :: address<br>
+`CIN` - 1 :: address<br>
 Console IN, acquire text from the system console.
 <details>
 <summary>Example</summary>
