@@ -43,7 +43,7 @@ OPCODE
 
 ***
 
-`ALOC` - 1<br>
+`ALOC` - 1 :: X<br>
 Allocate X memory spaces to be used later inside operations.
 <details>
 <summary>Example</summary>
@@ -57,7 +57,7 @@ ALOC
 
 ***
 
-`FREE` - 1<br>
+`FREE` - 1 :: X<br>
 Free X memory spaces.
 <details>
 <summary>Example</summary>
@@ -86,7 +86,7 @@ FREE
 
 ***
 
-`COUT` - 1<br>
+`COUT` - 1 :: text<br>
 Console OUT, print to the system console.
 <details>
 <summary>Example</summary>
@@ -289,5 +289,19 @@ Put absolute value of -31 in #49
 ABS
 ~49
 ~-31
+```
+</details>
+
+***
+
+`JMP` - 1 :: address<br>
+Set program counter to given address
+<details>
+<summary>Example</summary>
+Jumps to the first line of the code.
+
+```asm
+JMP
+~1
 ```
 </details>
