@@ -219,7 +219,7 @@ FMUL
 
 ***
 
-`SQRT` - 3 :: destination; x<br>
+`SQRT` - 2 :: destination; x<br>
 DEST ← floor( sqrt(X) ) ***Integer***
 <details>
 <summary>Example</summary>
@@ -234,7 +234,7 @@ SQRT
 
 ***
 
-`FSQRT` - 3 :: destination; x<br>
+`FSQRT` - 2 :: destination; x<br>
 DEST ← sqrt(X) ***Floating point***
 <details>
 <summary>Example</summary>
@@ -244,5 +244,50 @@ Put square root of 23 inside #3
 FSQRT
 ~3
 ~23
+```
+</details>
+
+***
+
+`FLR` - 2 :: destination; x<br>
+DEST ← floor(X)
+<details>
+<summary>Example</summary>
+Put floor of 33.9299 in memory address stored in #3.
+
+```asm
+FLR
+#3
+~33.9299
+```
+</details>
+
+***
+
+`CEIL` - 2 :: destination; x<br>
+DEST ← ceil(X)
+<details>
+<summary>Example</summary>
+Put ceiling of 2.71828 in memory address stored in #8
+
+```asm
+CEIL
+#8
+~2.71828
+```
+</details>
+
+***
+
+`ABS` - 2 :: destination; x<br>
+DEST ← abs(X)
+<details>
+<summary>Example</summary>
+Put absolute value of -31 in #49
+
+```asm
+ABS
+~49
+~-31
 ```
 </details>
