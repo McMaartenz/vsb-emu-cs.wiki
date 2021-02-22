@@ -715,3 +715,19 @@ PEEK
 ~35
 ```
 </details>
+
+***
+
+`RND` - 3 :: address, X, Y<br>
+Store a random number between X and Y into address
+<details>
+<summary>Example</summary>
+Generate a random number between #2 and #3 and store inside #1
+
+```asm
+RND
+~1
+#2
+#3
+```
+</details>
