@@ -308,14 +308,14 @@ JMP
 
 ***
 
-`JF` - 2 :: address, data<br>
-Set program counter to given address, if the given data is false (0).
+`JZ` - 2 :: address, data<br>
+Set program counter to given address, if the given data is 0.
 <details>
 <summary>Example</summary>
-Jumps to the first line of the code, if #2 is false (0).
+Jumps to the first line of the code, if #2 is 0.
 
 ```asm
-JF
+JZ
 ~1
 #2
 ```
@@ -323,14 +323,14 @@ JF
 
 ***
 
-`JT` - 2 :: address, data<br>
-Set program counter to given address, if the given data is anything but false (0).
+`JNZ` - 2 :: address, data<br>
+Set program counter to given address, if the given data is not 0.
 <details>
 <summary>Example</summary>
-Jumps to the third line of the code, if #1 is anything but false (0).
+Jumps to the third line of the code, if #1 is not 0.
 
 ```asm
-JT
+JNZ
 ~3
 #1
 ```
@@ -352,14 +352,14 @@ RJMP
 
 ***
 
-`RJF` - 2 :: address, data<br>
-Set program counter to given address relative to current, if the given data is false (0).
+`RJZ` - 2 :: address, data<br>
+Set program counter to given address relative to current, if the given data is 0.
 <details>
 <summary>Example</summary>
-Jumps seven lines forward, if #2 is false (0).
+Jumps seven lines forward, if #2 is 0.
 
 ```asm
-RJF
+RJZ
 ~7
 #2
 ```
@@ -367,14 +367,14 @@ RJF
 
 ***
 
-`RJT` - 2 :: address, data<br>
-Set program counter to given address relative to current, if the given data is anything but false (0).
+`RJNZ` - 2 :: address, data<br>
+Set program counter to given address relative to current, if the given data is not 0.
 <details>
 <summary>Example</summary>
-Jumps seventeen lines backwards, if #1 is anything but false (0).
+Jumps seventeen lines backwards, if #1 is not 0.
 
 ```asm
-RJT
+RJNZ
 ~-17
 #1
 ```
