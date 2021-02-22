@@ -613,3 +613,63 @@ RJBE
 #12
 ```
 </details>
+
+***
+
+`JP` - 2 :: address, x<br>
+Jump to the given address if X is positive. (X > 0)
+<details>
+<summary>Example</summary>
+Jump to 125 if #36 is positive.
+
+```asm
+JP
+~125
+#36
+```
+</details>
+
+***
+
+`RJP` - 2 :: address, x<br>
+Jump to the given address relative to the current if X is positive. (X > 0)
+<details>
+<summary>Example</summary>
+Jump forward 101 lines if #54 is positive.
+
+```asm
+RJP
+~101
+#54
+```
+</details>
+
+***
+
+`JN` - 2 :: address, x<br>
+Jump to the given address if X is negative(X < 0)
+<details>
+<summary>Example</summary>
+Jump to 12 if #366 is negative.
+
+```asm
+JN
+~12
+#366
+```
+</details>
+
+***
+
+`RJN` - 2 :: address, x<br>
+Jump to the given address relative to the current if X is negative.(X < 0)
+<details>
+<summary>Example</summary>
+Jump forward 123 lines if #542 is negative.
+
+```asm
+RJN
+~123
+#542
+```
+</details>
