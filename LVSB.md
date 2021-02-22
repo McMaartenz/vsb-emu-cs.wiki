@@ -731,3 +731,34 @@ RND
 #3
 ```
 </details>
+
+***
+
+`RD` - 2 :: address, X<br>
+Round X and store inside given address
+<details>
+<summary>Example</summary>
+Rounds 3.14159 to 3 and stores inside #5
+
+```asm
+RD
+~5
+~3.14159
+```
+</details>
+
+***
+
+`RDD` - 3 :: address, X, Y<br>
+Round X and keep Y digits after the point and store inside given address
+<details>
+<summary>Example</summary>
+Rounds 2.71828 to 2.72 and stores inside #6
+
+```asm
+RDD
+~6
+~2.71828
+~2
+```
+</details>
