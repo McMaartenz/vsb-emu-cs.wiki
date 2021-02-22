@@ -454,6 +454,8 @@ RJE
 ```
 </details>
 
+***
+
 `JNE` - 3 :: address, x, y<br>
 Jump to the given address if X != Y.
 <details>
@@ -481,5 +483,37 @@ RJNE
 ~25
 #3
 ~2017
+```
+</details>
+
+***
+
+`JA` - 3 :: address, x, y<br>
+Jump to the given address if X > Y
+<details>
+<summary>Example</summary>
+Jump to L4 if #32 is greater than 3.1.
+
+```asm
+JA
+~4
+#32
+~3.1
+```
+</details>
+
+***
+
+`RJA` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X > Y.
+<details>
+<summary>Example</summary>
+Jump back 6 lines if 1 is greater than 2020.
+
+```asm
+RJA
+~-6
+~1
+~2020
 ```
 </details>
