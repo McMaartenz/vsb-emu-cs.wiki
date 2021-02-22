@@ -517,3 +517,35 @@ RJA
 ~2020
 ```
 </details>
+
+***
+
+`JAE` - 3 :: address, x, y<br>
+Jump to the given address if X >= Y
+<details>
+<summary>Example</summary>
+Jump to L325 if #32 is greater than or equal to #130
+
+```asm
+JAE
+~325
+#32
+#130
+```
+</details>
+
+***
+
+`RJAE` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X >= Y.
+<details>
+<summary>Example</summary>
+Jump forward 644 lines if #431 is greater than #12.
+
+```asm
+RJAE
+~644
+#431
+#12
+```
+</details>
