@@ -673,3 +673,45 @@ RJN
 #542
 ```
 </details>
+
+***
+
+`PUSH` - 1 :: x<br>
+Push X to the stack.
+<details>
+<summary>Example</summary>
+Pushes #33 to the stack
+
+```asm
+PUSH
+#33
+```
+</details>
+
+***
+
+`POP` - 1 :: x<br>
+Pop from the stack, store in #X.
+<details>
+<summary>Example</summary>
+Pop from the stack and store it in #11.
+
+```asm
+POP
+~11
+```
+</details>
+
+***
+
+`PEEK` - 1 :: x<br>
+Peek from the stack, store in #X. Does not pop.
+<details>
+<summary>Example</summary>
+Peek from the stack and store it in #35.
+
+```asm
+PEEK
+~35
+```
+</details>
