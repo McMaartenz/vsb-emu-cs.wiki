@@ -540,10 +540,74 @@ JAE
 Jump to the given address relative to the current if X >= Y.
 <details>
 <summary>Example</summary>
-Jump forward 644 lines if #431 is greater than #12.
+Jump forward 644 lines if #431 is greater than or equal to #12.
 
 ```asm
 RJAE
+~644
+#431
+#12
+```
+</details>
+
+***
+
+`JB` - 3 :: address, x, y<br>
+Jump to the given address if X < Y
+<details>
+<summary>Example</summary>
+Jump to L325 if #32 is less than or equal to #130
+
+```asm
+JB
+~325
+#32
+#130
+```
+</details>
+
+***
+
+`RJB` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X < Y.
+<details>
+<summary>Example</summary>
+Jump forward 644 lines if #431 is less than #12.
+
+```asm
+RJB
+~644
+#431
+#12
+```
+</details>
+
+***
+
+`JBE` - 3 :: address, x, y<br>
+Jump to the given address if X <= Y
+<details>
+<summary>Example</summary>
+Jump to L325 if #32 is less than or equal to #130
+
+```asm
+JBE
+~325
+#32
+#130
+```
+</details>
+
+***
+
+`RJBE` - 3 :: address, x, y<br>
+Jump to the given address relative to the current if X <= Y.
+<details>
+<summary>Example</summary>
+Jump forward 644 lines if #431 is less than or equal to #12.
+
+```asm
+RJBE
 ~644
 #431
 #12
